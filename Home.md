@@ -1,7 +1,7 @@
 Welcome to the JavaScript wiki!
 /*
 Auther:Pragati Sanap
-Company:Angular Minds
+
 Date:22June2018
 */
 
@@ -491,7 +491,7 @@ Objects and Properties
 
 /*
 Auther:Pragati Sanap
-Company:Angular Minds
+
 Date:22June2018
 */
 
